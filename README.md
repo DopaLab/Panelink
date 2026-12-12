@@ -7,10 +7,10 @@
     <a href="https://github.com/DopaLab/Panelink/releases/latest"><img alt="Download for Windows" src="https://img.shields.io/badge/Download_for_Windows-6534A9?style=for-the-badge"></a>
     <a href="https://ko-fi.com/fgtranime"><img alt="Support on Ko-fi" src="https://img.shields.io/badge/Support_on_Ko--fi-F05D4F?style=for-the-badge&amp;logo=ko-fi&amp;logoColor=white"></a>
   </p>
-  <p><a href="#quick-start">Quick start</a> · <a href="#chapter-export-userscripts">Chapter exporters</a> · <a href="#what-to-expect">What to expect</a> · <a href="docs/BUILD.md">Build from source</a></p>
+  <p><a href="#quick-start">Quick start</a> · <a href="#cleanup-and-lettering">Screenshots</a> · <a href="#chapter-export-userscripts">Chapter exporters</a> · <a href="#what-to-expect">What to expect</a> · <a href="docs/BUILD.md">Build from source</a></p>
 </div>
 
-![Panelink editor showing the chapter library, page preview, lettering inspector, and editable text region on a demo page](docs/editor.png)
+[![Panelink editing English dialogue on a full-color comic page, with the chapter library and lettering tools visible](docs/screenshots/translation.webp)](docs/screenshots/translation.webp)
 
 Panelink keeps the artwork, lettering, glossary, and edit history on your PC. You send a compact batch to a vision-capable AI and bring back a structured reply. Then you can review a single balloon, repair its cleanup, or reletter the whole page without losing the rest of your work.
 
@@ -36,6 +36,14 @@ For hands-on work, the cleanup brush can paint with sampled color, inpaint, or b
 ### Retouch or letter a page with an image editor
 
 Under **Page tools**, copy or save a page for cleanup, or use **Copy page with lettering brief** to include the exact saved wording and placement. You can paste the brief separately if your image editor accepts one clipboard format at a time. Return the image with **Paste returned page** or **Open returned image**. Clean artwork sits beneath Panelink's lettering, while a finished lettered image becomes the translated page. Keep the original framing and the page ticket in the filename if your image editor strips metadata.
+
+## Cleanup and lettering
+
+Switch views to inspect the cleanup and lettering on the same page. In this example, the dialogue balloons are cleared while the original sound effect stays in the artwork. The lettering view places its English caption alongside it.
+
+| Cleaned artwork | Translated lettering |
+| --- | --- |
+| [![Cleaned comic page with empty dialogue balloons and the original sound effect preserved](docs/screenshots/cleanup.webp)](docs/screenshots/cleanup.webp) | [![The same page with dialogue restored in English and the sound-effect caption selected](docs/screenshots/lettering.webp)](docs/screenshots/lettering.webp) |
 
 ## Chapter export userscripts
 
